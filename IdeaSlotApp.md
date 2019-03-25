@@ -19,3 +19,21 @@
     ⅴ `IdeaSlotApp.xcodeproj`を開く
 
     ⅵ `⌘ + B`でビルドし、エラーが発生しなければOK
+
+## 使ってるリポジトリ
+### UI系
+* [SlideMenuControllerSwift](https://github.com/dekatotoro/SlideMenuControllerSwift)
+   ・・・サイドメニューの表示、画面遷移
+
+* [SwipeCellKit](https://github.com/SwipeCellKit/SwipeCellKit)
+   ・・・TableViewCellのカスタマイズ用
+
+* [DropDown](https://github.com/AssistoLab/DropDown)
+   ・・・ドロップダウンの表示用
+
+* [PopupWindow](https://github.com/shin8484/PopupWindow)
+   ・・・ポップアップビューの表示
+
+### DB
+* [RealmSwift](https://realm.io/docs/swift/latest)
+   ・・・モバイル向けDBフレームワーク
