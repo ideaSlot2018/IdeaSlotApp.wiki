@@ -14,7 +14,7 @@
 
     ⅲ クローンしたプロジェクトのディレクトリへ移動
 
-    ⅳ `carthage update --platform iOS`
+    ⅳ `carthage update --platform iOS --no-use-binaries`
 
     ⅴ `IdeaSlotApp.xcodeproj`を開く
 
