@@ -21,18 +21,32 @@ UI
 ## Classes
 ### View
 WordItemView.swift
-
- Wordリストの構成、文字入力時の処理。
+* Wordリストの構成、文字入力時の処理。
 
 IdeaSlotPickerView.swift
-
- スロット画面のスロット部分、カテゴリ選択ボタン、個別スロット部分を含む。
+* スロット画面のスロット部分、カテゴリ選択ボタン、個別スロット部分を含む。
 
 ### ViewController
 LeftMenuViewController.swift
+* メニュー部分の構成、処理を記述。
 
- メニュー部分の構成、処理を記述
+SlideMenuViewController.swift
+* メニュー部分(SlideMenuController)のオプションを定義。
 
+WordListViewController.swift
+* Wordリスト画面のロジックを記述。
+
+CategoryListViewController.swift
+* Categoryリスト画面のロジックを記述。
+
+IdeaListViewController.swift
+* Ideaリスト画面のロジックを記述。
+
+IdeaSlotViewController.swift
+* スロット画面のロジックを記述。
+
+IdeaDetailsViewController.swift
+* Idea詳細画面のロジックを記述。
 
 ### Form
 ### TableViewCell
