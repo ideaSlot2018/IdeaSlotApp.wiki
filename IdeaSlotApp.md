@@ -12,7 +12,7 @@
    ・・・info.plist
 
 ├ Resource
-   ・・・画像、
+   ・・・画像
 
 └ UI
    ・・・画面レイアウト
