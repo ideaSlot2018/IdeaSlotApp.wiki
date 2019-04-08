@@ -21,6 +21,7 @@ UI
 ## Classes
 ### View
 WordItemView.swift ・・・Wordリストの構成、文字入力時の処理。
+
 IdeaSlotPickerView.swift ・・・スロット画面のスロット部分、カテゴリ選択ボタン、個別スロット部分を含む。
 
 ### ViewController
